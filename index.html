@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Gestor de Tareas</h1>
+
+    <section class="panel">
+      <h2>Crear nueva tarea</h2>
+      <form id="task-form">
+        <label>
+          Descripción
+          <input type="text" id="description" placeholder="Escribe una tarea" required />
+        </label>
+        <label>
+          Fecha límite
+          <input type="datetime-local" id="due-date" />
+        </label>
+        <button type="submit">Agregar tarea</button>
+      </form>
+      <div id="notification" class="notification hidden"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Acciones</h2>
+      <div class="buttons">
+        <button id="load-storage">Cargar desde localStorage</button>
+        <button id="fetch-api">Obtener tareas desde API</button>
+        <button id="save-api">Guardar tareas en API</button>
+      </div>
+      <div id="api-message" class="api-message"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Lista de tareas</h2>
+      <div id="task-list" class="task-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
